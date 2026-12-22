@@ -38,8 +38,7 @@ For LisaTerminal at 19200 baud, choose **Serial B**. Set **Serial speed** in
 MiSTer to match the Lisa application. Available rates are 300, 1200, 2400,
 4800, 9600 and 19200 baud. A mismatch can cause repeated or garbled characters.
 
-Choose the host connection in **UART mode** (console, modem, MIDI or another
-bridge). Serial A and B share one MiSTer UART. Transmit on only one at a time.
+Choose the host connection in **UART mode** (console, modem, MIDI or another bridge). Serial A and B share one MiSTer UART. Transmit on only one at a time. To print from the Lisa, see [Printing](PRINTING.md).
 
 ## Macintosh XL (experimental)
 

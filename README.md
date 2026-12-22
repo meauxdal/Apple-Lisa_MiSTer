@@ -24,6 +24,7 @@ The Macintosh XL Screen Kit (608x431) is enabled when CPU ROM 3A is used. 800K d
 
 - [Disks](docs/DISKS.md) — image formats, blank drives, auto-mounting and checksums
 - [Settings](docs/SETTINGS.md) — video, speed, serial ports, ROMs and Macintosh XL
+- [Printing](docs/PRINTING.md) — saving Lisa print jobs as PDF
 - [Project and credits](docs/PROJECT.md) — hardware, development and licensing
 
 Ported from [alexthecat123’s LisaFPGA](https://github.com/alexthecat123/LisaFPGA). MiSTer port by Alan Steremberg.
